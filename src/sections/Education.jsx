@@ -1,23 +1,31 @@
+
 import { motion } from 'framer-motion';
 
 const education = [
   {
+    date: '09/2026 — Present',
+    degree: "Master's Degree in Engineering in Computer Science (LM-32)",
+    school: 'University of Messina — UNIME, Italy',
+    detail:
+      'Advanced studies in Computer Engineering, focusing on Artificial Intelligence, Dependable Computing, Distributed Systems, Cybersecurity, and advanced computing technologies.',
+  },
+  {
     date: '09/2022 — 06/2025',
     degree: 'Engineering Degree in Computer Science',
-    school: 'École Privée d’Ingénierie — EPI',
-    detail: 'Specialization: Technology',
+    school: 'École Privée d’Ingénierie — EPI, Tunisia',
+    detail: 'Specialization: Technology. Graduated with Excellent distinction.',
   },
   {
     date: '09/2020 — 06/2022',
     degree: 'Preparatory Studies for Engineering',
-    school: 'Institut Préparatoire aux Études d’Ingénieurs — Monastir',
-    detail: 'Engineering preparatory studies',
+    school: 'Institut Préparatoire aux Études d’Ingénieurs — Monastir, Tunisia',
+    detail: 'Engineering preparatory studies.',
   },
   {
     date: '2016 — 2020',
     degree: 'Scientific Baccalaureate',
-    school: 'Lycée Secondaire Sayeda',
-    detail: 'Scientific studies',
+    school: 'Lycée Secondaire Sayeda, Tunisia',
+    detail: 'Scientific studies.',
   },
 ];
 

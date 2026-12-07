@@ -87,7 +87,7 @@ function Hero() {
           <div className="hero-photo-decoration" />{" "}
           <div className="hero-photo-caption">
             {" "}
-            <span>Software Engineer</span> <span>Sousse · Tunisia</span>{" "}
+            <span>Software Engineer</span> <span>Messina · Italy</span>{" "}
           </div>{" "}
         </motion.div>{" "}
       </div>{" "}

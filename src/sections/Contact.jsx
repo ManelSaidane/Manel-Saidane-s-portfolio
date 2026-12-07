@@ -121,7 +121,7 @@ function Contact() {
         </div>
 
         <div className="contact-bottom">
-          <span>Sousse · Tunisia</span>
+          <span>Messina · Italy</span>
           <span>Available for opportunities</span>
         </div>
 

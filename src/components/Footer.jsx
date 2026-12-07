@@ -62,7 +62,7 @@ function Footer() {
           <div className="footer-column footer-location">
             <span className="footer-label">Based in</span>
 
-            <span>Sousse · Tunisia</span>
+            <span>Messina · Italy</span>
             <span>Available for opportunities</span>
           </div>
 

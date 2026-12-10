@@ -14,12 +14,7 @@ const cvOptions = [
     description: "International & technical applications",
     file: "/cv/Manel_Saidane_English_Resume.pdf",
   },
-  {
-    language: "Français",
-    label: "CV Français",
-    description: "French-speaking opportunities",
-    file: "/cv/Manel_Saidane_Français_Resume.pdf",
-  },
+
   {
     language: "Europass",
     label: "Europass CV",

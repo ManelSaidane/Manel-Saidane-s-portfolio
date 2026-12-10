@@ -55,7 +55,7 @@ function Contact() {
 
             {/* PHONE */}
             <a
-              href="tel:+21699043314"
+              href="tel:+39 352 271 3757"
               className="contact-link"
             >
               <span className="contact-icon">
@@ -65,7 +65,7 @@ function Contact() {
               <span className="contact-link-content">
                 <small>Phone</small>
                 <strong>
-                  +216 99 043 314
+                  +39 352 271 3757
                 </strong>
               </span>
 
